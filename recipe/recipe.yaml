@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "3.1.2"
+  version: "3.1.3"
 
 package:
   name: django-mptt-admin
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/mbraak/django-mptt-admin/archive/refs/tags/${{ version }}.tar.gz
-  sha256: bd89194bebc51a5360baf0cd66f6f30c13537815e0d4549f33435acaf33ba255
+  sha256: d8aec9dfb26ea2cad393b18648f60420a2e2920b14ca1405ea2f72988b2f80de
 
 build:
   number: 0
